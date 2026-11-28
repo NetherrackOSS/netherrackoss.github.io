@@ -50,6 +50,7 @@
 <li>✅ Eating food</li>
 <li>✅ Player-versus-player combat with reach, weapon damage, knockback and invulnerability ticks</li>
 <li>✅ Item entities: dropped items, death drops when a player dies, and items burning in lava or fire</li>
+<li>✅ Primed TNT: flint and steel or fire-charge ignition, a rolling fuse, Nukkit-style blasts, drops, chain reactions and explosion damage</li>
 <li>✅ Commands: <code>help</code>, <code>version</code>, <code>gamemode</code>, <code>difficulty</code>, <code>time</code>, <code>weather</code>, <code>give</code>, <code>clear</code>, <code>kill</code>, <code>kick</code>, <code>ban</code>, <code>pardon</code>, <code>banlist</code>, <code>tp</code>, <code>op</code>, <code>deop</code>, <code>whitelist</code>, <code>reload</code>, <code>plugins</code>, <code>stop</code></li>
 <li>✅ Operators and permission levels</li>
 <li>✅ Whitelist: <code>white-list</code>, <code>whitelist.json</code> and the <code>/whitelist</code> command</li>
@@ -83,6 +84,7 @@
   <li><strong>Client movement isn&rsquo;t validated.</strong> Positions are currently accepted as the client reports them.</li>
   <li><strong>Plugin reload is best-effort.</strong> <code>/reload</code> hot-reloads plugins, but complex classloader or state-heavy plugins may still need a full server restart.</li>
   <li><strong>Plugin command suggestions can lag.</strong> API permission changes take effect when a command runs, but a player&rsquo;s already-sent suggestions aren&rsquo;t refreshed until the server sends them again.</li>
+  <li><strong>TNT activation is limited.</strong> Flint and steel and fire charges light TNT; redstone signals, fire spread, fire aspect and dispensers do not prime it yet.</li>
   <li><strong>Some vanilla data predates 1.26.60.</strong> A few newer blocks or entities may be missing or appear as the unknown-block texture.</li>
 </ul>
 <p>None of this is hidden on purpose &mdash; Netherrack is young, and this list will shrink over time. If you hit something not covered here, <a href="https://github.com/NetherrackOSS/Netherrack/issues">open an issue</a>.</p>
@@ -97,6 +99,7 @@
   <li>Crafting with a real client: recipe book entries, previews and results.</li>
   <li>Death drops landing in unloaded chunks or in the void, or dying while flying or with a chest-like screen open.</li>
   <li>Burning dropped items and their flame animation with a real client.</li>
+  <li>TNT placement, ignition, fuse visuals, block damage, drops, knockback and chain reactions with a real Bedrock client.</li>
   <li>Whitelist enforcement, operator bypass and <code>/whitelist</code> with a real client.</li>
   <li>Ban enforcement, the kick-on-ban message and <code>/ban</code>, <code>/pardon</code> and <code>/banlist</code> with a real client.</li>
   <li>Every gameplay mechanic and block interaction.</li>
